@@ -1,0 +1,179 @@
+Board,Type,Ref,Value,From,To,Third pin,Nets
+B,Chip,U2,TAB1043,"pin 1 at f34, pin 8 at f27","pin 9 at e27, pin 16 at e34",,notch towards column 63
+B,"Trimmer (pin 1, wiper, pin 3)",R10,100k,h57,g56,h55,B_SUM / B_Q3B
+B,Transistor,Q3,BC548B,b41,b40,b39,B_Q3C / B_Q3B / B_TAIL
+B,Transistor,Q4,BC548B,d39,d38,d37,B_TAIL / REF / B_Q4C
+B,"Trimmer (pin 1, wiper, pin 3)",R11,500k,i41,h40,i39,B_OUTM / B_OUTA
+B,Pot (three holes) or stand-ins,RV2b,2x100K (MEC 87110) BLEND,i22,i21,i20,BRIDGE_OUT / N_BLB / REF
+B,Pot (three holes) or stand-ins,RV3,100K (MEC 87100),i18,i17,i16,VOL_TOP / VOL_WIPER / REF
+B,Pot (three holes) or stand-ins,RV2a,2x100K (MEC 87110) BLEND,i14,i13,i12,REF / N_BLA / NECK_OUT
+B,Resistor,R21,220k,j48,j51,,BRIDGE_PRE / B_Q3B
+B,Capacitor,C17,220p,j52,"REF (bottom) rail, near col 51",,B_Q3B / REF
+B,Capacitor,C6,470p,j57,"REF (bottom) rail, near col 57",,B_SUM / REF
+B,Resistor,R44,1M,a27,"REF (top) rail, near col 27",,B_FP / REF
+B,Electrolytic (+ first),C13,4.7u,"+9V rail, near col 55","REF (top) rail, near col 55",,+9V / REF
+B,Electrolytic (+ first),C14,4.7u,"REF (bottom) rail, near col 55","GND rail, near col 55",,REF / GND
+B,Resistor,R18,47k,"+9V rail, near col 41",a41,,+9V / B_Q3C
+B,Resistor,R17,47k,"+9V rail, near col 37",a37,,+9V / B_Q4C
+B,Resistor,R46,2.2k,g26,g25,,B_C29 / B_X
+B,Switch link,SW2b,,i26,i25,,B_C29 / B_X
+B,Resistor,R47,5.6k,j25,"REF (bottom) rail, near col 25",,B_X / REF
+B,Capacitor,C29,470n,b29,b26,,B_FOUT / B_C29
+B,Capacitor,C28,10n,c28,c25,,B_FM / B_X
+B,Capacitor,C26,10n,d24,d27,,B_C27 / B_FP
+B,Capacitor,C30,10n,a16,a18,,B_POTMID / B_FOUT
+B,Capacitor,C27,2.2n,a24,"REF (top) rail, near col 24",,B_C27 / REF
+B,Capacitor,C8,22n,f53,f51,,B_SUM / B_Q3B
+B,Capacitor,C18,470p,a31,a32,,BRIDGE_PRE / B_Q4C
+B,Capacitor,C36,220p,g33,g32,,B_OUTM / B_OUTA
+B,Resistor,R45,1M,a28,a29,,B_FM / B_FOUT
+B,Resistor,R14,100k,e39,f38,,B_TAIL / GND
+B,Resistor,R5,220k,a62,a58,,B_PU1 / B_SUM
+B,Capacitor,C9,470p,b62,b58,,B_PU1 / B_SUM
+B,Resistor,R6,220k,c54,c58,,B_PU2 / B_SUM
+B,Capacitor,C10,470p,d54,d58,,B_PU2 / B_SUM
+B,Resistor,R7,220k,a52,a48,,B_PU3 / B_SUM
+B,Capacitor,C11,470p,b52,b48,,B_PU3 / B_SUM
+B,Resistor,R8,220k,c44,c48,,B_PU4 / B_SUM
+B,Capacitor,C12,470p,d44,d48,,B_PU4 / B_SUM
+B,Resistor,R26,2.2k,a4,a8,,BRIDGE_PRE / B_RESA
+B,Resistor,R25,5.6k,b8,"REF (top) rail, near col 10",,B_RESA / REF
+B,Switch link,SW2a,,c4,c8,,BRIDGE_PRE / B_RESA
+B,Resistor,R43,10k,d8,d12,,B_RESA / B_POTIN
+B,Pot gang or stand-in,RV4a,2x220K,b12,b16,,B_POTIN / B_POTMID
+B,Pot gang or stand-in,RV4b,2x220K,c16,c20,,B_POTMID / B_POTOUT
+B,Resistor,R40,330k,e12,e16,,B_POTIN / B_POTMID
+B,Resistor,R41,330k,d16,d20,,B_POTMID / B_POTOUT
+B,Resistor,R42,15k,b20,b24,,B_POTOUT / B_C27
+B,Resistor,R48,47k,f26,f22,,B_C29 / BRIDGE_OUT
+B,Resistor,R50,47k,f13,f18,,N_BLA / VOL_TOP
+B,Resistor,R49,47k,g21,g18,,N_BLB / VOL_TOP
+B,Resistor,R57,47k,h36,h33,,VOL_WIPER / B_OUTM
+B,Resistor,R39,1k,f40,f43,,B_OUTA / OUT
+B,Resistor,R19,220k,g31,g28,,+9V / DIV_MID
+B,Resistor,R20,220k,j28,"GND rail, near col 28",,DIV_MID / GND
+B,Resistor,R54,330k,"REF (top) rail, near col 34",b34,,REF / U2_BIAS1
+B,Resistor,R55,470k,h30,h27,,REF / U2_BIAS2
+B,Resistor,RP,100R,a2,"+9V rail, near col 3",,BATT+ / +9V
+B,Electrolytic (+ first),CO,10u,g43,g44,,OUT / OUT_AC
+B,Resistor,RB,100k,j44,"GND rail, near col 45",,OUT_AC / GND
+B,Wire link,W1,,c41,c33,,B_Q3C
+B,Wire link,W2,,b37,b32,,B_Q4C
+B,Wire link,W3,,f48,d31,,BRIDGE_PRE
+B,Wire link,W4,,b31,b4,,BRIDGE_PRE
+B,Wire link,W5,,d30,"GND rail, near col 30",,GND
+B,Wire link,W6,,j38,"GND rail, near col 39",,GND
+B,Wire link,W7,,c29,b18,,B_FOUT
+B,Wire link,W8,,j34,"REF (bottom) rail, near col 34",,REF
+B,Wire link,W9,,j30,"REF (bottom) rail, near col 30",,REF
+B,Wire link,W10,,j29,"REF (bottom) rail, near col 29",,REF
+B,Wire link,W11,,a38,"REF (top) rail, near col 39",,REF
+B,Wire link,W12,,j20,"REF (bottom) rail, near col 21",,REF
+B,Wire link,W13,,g16,"REF (bottom) rail, near col 16",,REF
+B,Wire link,W14,,g14,"REF (bottom) rail, near col 15",,REF
+B,Wire link,W15,,i33,g41,,B_OUTM
+B,Wire link,W16,,h32,g40,,B_OUTA
+B,Wire link,W17,,j40,j39,,B_OUTA
+B,Wire link,W18,,h31,"+9V rail, near col 31",,+9V
+B,Wire link,W19,,e58,g53,,B_SUM
+B,Wire link,W20,,h53,e48,,B_SUM
+B,Wire link,W21,,g52,g51,,B_Q3B
+B,Wire link,W22,,h51,e40,,B_Q3B
+B,Wire link,W23,,e26,h26,,B_C29
+B,Wire link,W24,,e25,h25,,B_X
+B,Wire link,W25,,g17,g36,,VOL_WIPER
+B,Wire link,W26,,"REF (top) rail, near col 3","REF (bottom) rail, near col 3",,REF
+B,Wire link,W27,,j53,i57,,B_SUM
+B,Wire link,W28,,i52,i55,,B_Q3B
+B,Wire link,W29,,f56,f55,,B_Q3B
+B,Wire leaving the board,String 1 lead,,c62,,,B_PU1
+B,Wire leaving the board,String 2 lead,,a54,,,B_PU2
+B,Wire leaving the board,String 3 lead,,c52,,,B_PU3
+B,Wire leaving the board,String 4 lead,,a44,,,B_PU4
+B,Wire leaving the board,NECK OUT from board A,,f12,,,NECK_OUT
+B,Wire leaving the board,VOL TOP from board A,,h18,,,VOL_TOP
+B,Wire leaving the board,OUTPUT,,f44,,,OUT_AC
+B,Wire leaving the board,Battery +,,b2,,,BATT+
+A,Chip,U1,TAB1043,"pin 1 at f34, pin 8 at f27","pin 9 at e27, pin 16 at e34",,notch towards column 63
+A,"Trimmer (pin 1, wiper, pin 3)",R9,100k,h57,g56,h55,N_SUM / N_Q1B
+A,Transistor,Q1,BC548B,b41,b40,b39,N_Q1C / N_Q1B / N_TAIL
+A,Transistor,Q2,BC548B,d39,d38,d37,N_TAIL / REF / N_Q2C
+A,"Trimmer (pin 1, wiper, pin 3)",R12,200k,i42,h41,i40,N_ATTM / ATTACK_OUT
+A,Resistor,R22,150k,j49,j51,,NECK_PRE / N_Q1B
+A,Capacitor,C16,220p,j52,"REF (bottom) rail, near col 51",,N_Q1B / REF
+A,Capacitor,C5,470p,j57,"REF (bottom) rail, near col 57",,N_SUM / REF
+A,Resistor,R32,1M,a27,"REF (top) rail, near col 27",,N_FP / REF
+A,Resistor,R16,47k,"+9V rail, near col 41",a41,,+9V / N_Q1C
+A,Resistor,R15,47k,"+9V rail, near col 37",a37,,+9V / N_Q2C
+A,Resistor,R33,2.7k,g19,g18,,N_FO2 / N_X
+A,Switch link,SW1b,,i19,i18,,N_FO2 / N_X
+A,Resistor,R34,15k,j18,"REF (bottom) rail, near col 18",,N_X / REF
+A,Capacitor,C22,470n,b29,b26,,N_FOUT / N_FO2
+A,Capacitor,C23,10n,c28,c25,,N_FM / N_X
+A,Capacitor,C19,10n,d24,d27,,N_C21 / N_FP
+A,Capacitor,C20,33n,a16,a18,,N_B / N_FOUT
+A,Capacitor,C21,4.7n,a24,"REF (top) rail, near col 24",,N_C21 / REF
+A,Capacitor,C7,22n,f53,f51,,N_SUM / N_Q1B
+A,Capacitor,C15,470p,a31,a32,,NECK_PRE / N_Q2C
+A,Capacitor,C25,1n,g26,g28,,N_HP1 / N_HP2
+A,Capacitor,C24,1n,f24,f26,,N_HPIN / N_HP1
+A,Resistor,R30,1M,a28,a29,,N_FM / N_FOUT
+A,Resistor,R13,100k,e39,f38,,N_TAIL / GND
+A,Resistor,R1,220k,a62,a58,,N_PU1 / N_SUM
+A,Capacitor,C1,470p,b62,b58,,N_PU1 / N_SUM
+A,Resistor,R2,220k,c54,c58,,N_PU2 / N_SUM
+A,Capacitor,C2,470p,d54,d58,,N_PU2 / N_SUM
+A,Resistor,R3,220k,a52,a48,,N_PU3 / N_SUM
+A,Capacitor,C3,470p,b52,b48,,N_PU3 / N_SUM
+A,Resistor,R4,220k,c44,c48,,N_PU4 / N_SUM
+A,Capacitor,C4,470p,d44,d48,,N_PU4 / N_SUM
+A,Resistor,R24,2.7k,a4,a8,,NECK_PRE / N_FIN
+A,Switch link,SW1a,,b4,b8,,NECK_PRE / N_FIN
+A,Resistor,R23,15k,c8,"REF (top) rail, near col 11",,N_FIN / REF
+A,Resistor,R27,4.7k,d8,d12,,N_FIN / N_RVR
+A,Pot gang or stand-in,RV1a,2x220K,b16,b12,,N_B / N_RVR
+A,Pot gang or stand-in,RV1b,2x220K,c16,c20,,N_B / N_RVF
+A,Resistor,R29,330k,e16,e12,,N_B / N_RVR
+A,Resistor,R28,330k,d16,d20,,N_B / N_RVF
+A,Resistor,R31,4.7k,b20,b24,,N_RVF / N_C21
+A,Resistor,R35,47k,f19,f15,,N_FO2 / NECK_OUT
+A,Resistor,R60,4.7k,g21,g24,,NECK_PRE / N_HPIN
+A,Resistor,R36,33k,h26,h29,,N_HP1 / N_HPOUT
+A,Resistor,R37,33k,i28,"REF (bottom) rail, near col 28",,N_HP2 / REF
+A,Resistor,R38,100k,g30,g33,,N_HPOUT / N_ATTM
+A,Capacitor,C35,1n,f41,f44,,ATTACK_OUT / N_ATTC
+A,Resistor,R51,1M,g44,g47,,N_ATTC / VOL_TOP
+A,Switch link,SW3a,,h44,h47,,N_ATTC / VOL_TOP
+A,Resistor,R52,470k,b34,"REF (top) rail, near col 34",,U1_BIAS1 / REF
+A,Resistor,R53,470k,i27,"REF (bottom) rail, near col 27",,U1_BIAS2 / REF
+A,Wire link,W1,,c41,c33,,N_Q1C
+A,Wire link,W2,,b37,b32,,N_Q2C
+A,Wire link,W3,,f49,d31,,NECK_PRE
+A,Wire link,W4,,c31,c4,,NECK_PRE
+A,Wire link,W5,,e4,f21,,NECK_PRE
+A,Wire link,W6,,d30,"GND rail, near col 30",,GND
+A,Wire link,W7,,j38,"GND rail, near col 39",,GND
+A,Wire link,W8,,c29,b18,,N_FOUT
+A,Wire link,W9,,j34,"REF (bottom) rail, near col 34",,REF
+A,Wire link,W10,,a38,"REF (top) rail, near col 39",,REF
+A,Wire link,W11,,h33,g42,,N_ATTM
+A,Wire link,W12,,h32,g41,,ATTACK_OUT
+A,Wire link,W13,,j41,j40,,ATTACK_OUT
+A,Wire link,W14,,h31,"+9V rail, near col 31",,+9V
+A,Wire link,W15,,i30,i29,,N_HPOUT
+A,Wire link,W16,,e58,g53,,N_SUM
+A,Wire link,W17,,h53,e48,,N_SUM
+A,Wire link,W18,,g52,g51,,N_Q1B
+A,Wire link,W19,,h51,e40,,N_Q1B
+A,Wire link,W20,,e26,h19,,N_FO2
+A,Wire link,W21,,e25,h18,,N_X
+A,Wire link,W22,,"REF (top) rail, near col 3","REF (bottom) rail, near col 3",,REF
+A,Wire link,W23,,j53,i57,,N_SUM
+A,Wire link,W24,,i52,i55,,N_Q1B
+A,Wire link,W25,,f56,f55,,N_Q1B
+A,Wire leaving the board,String 1 lead,,c62,,,N_PU1
+A,Wire leaving the board,String 2 lead,,a54,,,N_PU2
+A,Wire leaving the board,String 3 lead,,c52,,,N_PU3
+A,Wire leaving the board,String 4 lead,,a44,,,N_PU4
+A,Wire leaving the board,NECK OUT to board B,,g15,,,NECK_OUT
+A,Wire leaving the board,VOL TOP to board B,,f47,,,VOL_TOP
