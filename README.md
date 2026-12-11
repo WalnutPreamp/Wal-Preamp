@@ -8,15 +8,15 @@ Schematics, a breadboard build, measurements of that build and a parts list for 
 
 | Folder | What is in it |
 |---|---|
-| `schematics/` | The KiCad schematic, draft v0.5 as updated on 3 December (three sheets), the same circuit drawn on one sheet (PDF and PNG), and a comparison of the traced component values with the Kinkh and Dario schematics |
+| `schematics/` | The KiCad schematic, draft v0.6 (three sheets), the same circuit drawn on one sheet (PDF and PNG), and a comparison of the traced component values with the Kinkh and Dario schematics |
 | `breadboard/` | Build sheet v3 for a two-breadboard version, the wiring diagram for each board with every wire numbered (PDF and PNG), the wiring list (CSV) and a photo of the two boards as built |
 | `measurements/` | Five charts of the breadboard build measured against the calculations, with a note on how they were made and what they do not show |
 | `parts/` | The parts list for one set, with supplier links and prices (spreadsheet and PDF), and a later plan for the fixed resistors (spreadsheet and PDF) |
 
 ## Reading the files
 
-- Reference designators (R1, C1 and so on) follow the KiCad schematic, draft v0.5. The one-sheet drawing uses placement-map numbers (A1, B1 and so on) instead.
-- The KiCad schematic was updated on 3 December and still carries the label draft v0.5. It differs from the drawing of 20 November in two places: how the pins of the volume push/pull switch are connected, and which pins of the four trimmers and the bridge filter pot are used. No component value has changed, and no other connection. The one-sheet drawing does not show those pins and is unchanged.
+- Reference designators (R1, C1 and so on) follow the KiCad schematic, draft v0.6. The one-sheet drawing uses placement-map numbers (A1, B1 and so on) instead.
+- The KiCad schematic is draft v0.6 of 11 December. It differs from draft v0.5 of 20 November in two places: how the pins of the volume push/pull switch are connected, and which pins of the four trimmers and the bridge filter pot are used. No component value has changed, and no other connection. The one-sheet drawing does not show those pins and is unchanged.
 - "Fretted" and "fretless" in the drawing notes are the two instruments studied. Folder names in those notes, such as "00 Working files", are working files that are not in this repository.
 - The breadboard build has no transformer, and it was built and measured with fixed resistors and wire links in place of the pots and switches. Its parts list differs from the main one, and the build sheet says where.
 - Hole names in the breadboard files follow an 830-point breadboard printed 63 to 1 from left to right, with row a at the top. Wire numbers (W1, W2 and so on) are the same in the diagrams, the build sheet and the wiring list, and each board has its own set.
@@ -27,7 +27,7 @@ Schematics, a breadboard build, measurements of that build and a parts list for 
 
 ## Changes
 
-- **11 December 2026:** status updated after the breadboard was powered and measured. `measurements/` added. KiCad schematic replaced with the drawing as updated on 3 December. Resistor plan added to `parts/`. The comparison of component values moved from the top level into `schematics/`.
+- **11 December 2026:** status updated after the breadboard was powered and measured. `measurements/` added. KiCad schematic replaced with draft v0.6. Resistor plan added to `parts/`. The comparison of component values moved from the top level into `schematics/`.
 - **30 November 2026:** breadboard files brought to v3, with every wire numbered, and a tick sheet and photo added.
 - **26 November 2026:** first upload.
 
